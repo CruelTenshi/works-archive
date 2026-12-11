@@ -3939,7 +3939,7 @@
     {
       "id": "b0747ae2-6042-4354-b985-ca6682037db0",
       "title": "\"캐피탈리즘 호!\" 하는 만화",
-      "image": "캐피탈리즘 호.webp",
+      "image": "capitalism-ho-portrait.webp",
       "namuWikiUrl": "https://namu.wiki/w/%22%EC%BA%90%ED%94%BC%ED%83%88%EB%A6%AC%EC%A6%98%20%ED%98%B8!%22%20%ED%95%98%EB%8A%94%20%EB%A7%8C%ED%99%94",
       "watchedAt": "",
       "rating": 5,
