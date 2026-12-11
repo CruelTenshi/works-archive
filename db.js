@@ -30,7 +30,7 @@
     "만화",
     "라이트노벨",
     "드라마",
-    "게임"
+    "스토리텔링 게임"
   ]);
 
   const INITIAL_WORKS = [
@@ -3340,7 +3340,7 @@
       "image": "인랑.webp",
       "namuWikiUrl": "https://namu.wiki/w/%EC%9D%B8%EB%9E%91(%EC%98%81%ED%99%94)",
       "watchedAt": "",
-      "rating": 4,
+      "rating": 3.5,
       "review": "",
       "longReview": "",
       "types": ["영화"],
@@ -3357,8 +3357,8 @@
       "rating": 5,
       "review": "",
       "longReview": "",
-      "types": ["게임"],
-      "lifeWork": false,
+      "types": ["스토리텔링 게임"],
+      "lifeWork": true,
       "status": "completed",
       "createdAt": "2026-11-15T14:57:10.199Z"
     },
@@ -3371,7 +3371,7 @@
       "rating": 5,
       "review": "",
       "longReview": "",
-      "types": ["게임"],
+      "types": ["스토리텔링 게임"],
       "lifeWork": false,
       "status": "completed",
       "createdAt": "2026-11-15T14:57:10.200Z"
@@ -3385,7 +3385,7 @@
       "rating": 4,
       "review": "",
       "longReview": "",
-      "types": ["게임"],
+      "types": ["스토리텔링 게임"],
       "lifeWork": false,
       "status": "completed",
       "createdAt": "2026-11-15T14:57:10.201Z"
@@ -3399,8 +3399,8 @@
       "rating": 5,
       "review": "",
       "longReview": "",
-      "types": ["게임"],
-      "lifeWork": false,
+      "types": ["스토리텔링 게임"],
+      "lifeWork": true,
       "status": "completed",
       "createdAt": "2026-11-15T14:57:10.202Z"
     },
@@ -3893,6 +3893,76 @@
       "lifeWork": false,
       "status": "completed",
       "createdAt": "2026-11-16T02:27:34.127Z"
+    },
+    {
+      "id": "709c36fd-a79f-4e13-a95c-f79b3ac18dc5",
+      "title": "Portal 1",
+      "image": "Portal 1.webp",
+      "namuWikiUrl": "https://namu.wiki/w/Portal(%EA%B2%8C%EC%9E%84)",
+      "watchedAt": "",
+      "rating": 5,
+      "review": "",
+      "longReview": "",
+      "types": ["스토리텔링 게임"],
+      "lifeWork": false,
+      "status": "completed",
+      "createdAt": "2026-12-11T11:11:47.654Z"
+    },
+    {
+      "id": "41462a51-78aa-473a-a85d-4a7e84d74bda",
+      "title": "Portal 2",
+      "image": "Portal 2.webp",
+      "namuWikiUrl": "https://namu.wiki/w/Portal%202",
+      "watchedAt": "",
+      "rating": 5,
+      "review": "",
+      "longReview": "",
+      "types": ["스토리텔링 게임"],
+      "lifeWork": false,
+      "status": "completed",
+      "createdAt": "2026-12-11T11:11:47.655Z"
+    },
+    {
+      "id": "dc29f6f0-fdfd-42a9-b26f-6077d99fbb07",
+      "title": "Rise of the Tomb Raider",
+      "image": "Rise of the Tomb Raider.webp",
+      "namuWikiUrl": "https://namu.wiki/w/%EB%9D%BC%EC%9D%B4%EC%A6%88%20%EC%98%A4%EB%B8%8C%20%EB%8D%94%20%ED%88%BC%20%EB%A0%88%EC%9D%B4%EB%8D%94",
+      "watchedAt": "",
+      "rating": 4.5,
+      "review": "",
+      "longReview": "",
+      "types": ["스토리텔링 게임"],
+      "lifeWork": false,
+      "status": "completed",
+      "createdAt": "2026-12-11T11:11:47.656Z"
+    },
+    {
+      "id": "b0747ae2-6042-4354-b985-ca6682037db0",
+      "title": "\"캐피탈리즘 호!\" 하는 만화",
+      "image": "캐피탈리즘 호.webp",
+      "namuWikiUrl": "https://namu.wiki/w/%22%EC%BA%90%ED%94%BC%ED%83%88%EB%A6%AC%EC%A6%98%20%ED%98%B8!%22%20%ED%95%98%EB%8A%94%20%EB%A7%8C%ED%99%94",
+      "watchedAt": "",
+      "rating": 5,
+      "review": "",
+      "longReview": "",
+      "types": ["만화"],
+      "lifeWork": false,
+      "status": "completed",
+      "createdAt": "2026-12-11T11:11:47.657Z"
+    },
+    {
+      "id": "721f1b2d-e915-441c-9d9a-cc36c9d9757c",
+      "title": "프로젝트 헤일 메리",
+      "image": "프로젝트 헤일 메리.webp",
+      "namuWikiUrl": "https://namu.wiki/w/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%ED%97%A4%EC%9D%BC%EB%A9%94%EB%A6%AC(%EC%98%81%ED%99%94)",
+      "watchedAt": "",
+      "rating": 4.5,
+      "review": "",
+      "longReview": "",
+      "types": ["영화"],
+      "lifeWork": false,
+      "status": "completed",
+      "createdAt": "2026-12-11T11:11:47.658Z"
     }
   ];
 
