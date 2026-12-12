@@ -3981,7 +3981,7 @@
     {
       "id": "61c1a276-cc84-4b0b-aa2b-00731ff5b420",
       "title": "스도리카",
-      "image": "",
+      "image": "sdorica.webp",
       "namuWikiUrl": "",
       "watchedAt": "",
       "rating": 4.5,
@@ -3995,7 +3995,7 @@
     {
       "id": "70a11515-0fd6-4e06-8afe-5db0c5d6fdd7",
       "title": "키보토스 피폐 만화(잼토참)",
-      "image": "",
+      "image": "kivotos-comic.webp",
       "namuWikiUrl": "",
       "watchedAt": "",
       "rating": 5,
@@ -4009,7 +4009,7 @@
     {
       "id": "4fb5409b-187f-46a1-9e22-611d98f86a2a",
       "title": "1일 1시노(잼토참)",
-      "image": "",
+      "image": "one-hoshino-a-day.webp",
       "namuWikiUrl": "",
       "watchedAt": "",
       "rating": 5,
