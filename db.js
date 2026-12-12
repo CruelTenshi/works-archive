@@ -3963,6 +3963,62 @@
       "lifeWork": false,
       "status": "completed",
       "createdAt": "2026-12-11T11:11:47.658Z"
+    },
+    {
+      "id": "ab2c2e91-7ec6-4ebc-8983-baedbf2c1beb",
+      "title": "퐁당퐁당 LOVE",
+      "image": "splash-splash-love.webp",
+      "namuWikiUrl": "https://namu.wiki/w/%ED%90%81%EB%8B%B9%ED%90%81%EB%8B%B9%20LOVE",
+      "watchedAt": "",
+      "rating": 5,
+      "review": "",
+      "longReview": "",
+      "types": ["드라마"],
+      "lifeWork": false,
+      "status": "completed",
+      "createdAt": "2026-12-12T08:09:41.957Z"
+    },
+    {
+      "id": "61c1a276-cc84-4b0b-aa2b-00731ff5b420",
+      "title": "스도리카",
+      "image": "",
+      "namuWikiUrl": "",
+      "watchedAt": "",
+      "rating": 4.5,
+      "review": "",
+      "longReview": "",
+      "types": ["스토리텔링 게임"],
+      "lifeWork": false,
+      "status": "completed",
+      "createdAt": "2026-12-12T08:09:41.958Z"
+    },
+    {
+      "id": "70a11515-0fd6-4e06-8afe-5db0c5d6fdd7",
+      "title": "키보토스 피폐 만화(잼토참)",
+      "image": "",
+      "namuWikiUrl": "",
+      "watchedAt": "",
+      "rating": 5,
+      "review": "",
+      "longReview": "",
+      "types": ["만화"],
+      "lifeWork": false,
+      "status": "completed",
+      "createdAt": "2026-12-12T08:09:41.959Z"
+    },
+    {
+      "id": "4fb5409b-187f-46a1-9e22-611d98f86a2a",
+      "title": "1일 1시노(잼토참)",
+      "image": "",
+      "namuWikiUrl": "",
+      "watchedAt": "",
+      "rating": 5,
+      "review": "",
+      "longReview": "",
+      "types": ["만화"],
+      "lifeWork": false,
+      "status": "completed",
+      "createdAt": "2026-12-12T08:09:41.960Z"
     }
   ];
 

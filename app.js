@@ -8,7 +8,8 @@
   const $$ = selector => [...document.querySelectorAll(selector)];
   const DB = window.WorksDB;
   const PAGE_SIZE = 12;
-  const state = { status: "all", type: "애니메이션", sort: "name", query: "", filtered: [], shown: 0 };
+  const DEFAULT_FILTERS = Object.freeze({ status: "all", type: "all", sort: "rating-high", query: "" });
+  const state = { ...DEFAULT_FILTERS, filtered: [], shown: 0 };
   const grid = $("#work-grid");
   const dialog = $("#work-dialog");
   const detailDialog = $("#detail-dialog");
@@ -69,6 +70,7 @@
   }
   initializeTypeOptions();
   $("#type-filter").value = state.type;
+  $("#sort-select").value = state.sort;
 
   const favoriteBadgeContent = '<svg class="badge-emblem" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 7 5 4 4-7 4 7 5-4-2 11H5z"/><path d="M6 21h12M8 15h8"/><path d="M12 11v3"/></svg><span class="badge-label">인생작</span>';
 
@@ -290,10 +292,10 @@
   $("#empty-action").addEventListener("click", () => {
     if (!DB.getAll().length) { openEditor(); return; }
     clearTimeout(searchTimer);
-    state.status = "all"; state.type = "애니메이션"; state.sort = "name"; state.query = "";
-    $("#type-filter").value = "애니메이션";
-    $("#sort-select").value = "name";
-    $("#search-input").value = "";
+    Object.assign(state, DEFAULT_FILTERS);
+    $("#type-filter").value = state.type;
+    $("#sort-select").value = state.sort;
+    $("#search-input").value = state.query;
     $$(".status-tab").forEach(tab => {
       const active = tab.dataset.status === "all";
       tab.classList.toggle("active", active);
