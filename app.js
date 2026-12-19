@@ -23,7 +23,13 @@
   let detailWorkId = null;
 
   const escapeHTML = value => String(value).replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
-  const imageURL = filename => filename ? `img/${encodeURIComponent(filename)}` : "img/default.svg";
+  const coverSources = new Map([
+    ["look-back.jpg", "https://image.aladin.co.kr/product/29088/67/cover500/k932837765_1.jpg"],
+    ["goodbye-eri.jpg", "https://makeshop-multi-images.akamaized.net/daniel/itemimages/000000068288_2a0im8k.jpg"],
+    ["edgerunners-2.jpg", "https://cimg.kgl-systems.io/camion/files/dengeki/80005/a24784510906e05498d13250ed1010db3.jpg?x=1280"],
+    ["wings-of-desire.jpg", "https://ojsfile.ohmynews.com/STD_IMG_FILE/2025/0411/IE003441678_STD.jpg"]
+  ]);
+  const imageURL = filename => coverSources.get(filename) ?? (filename ? `img/${encodeURIComponent(filename)}` : "img/default.svg");
   const formatRating = value => Number(value).toFixed(1);
 
   function showToast(message) {

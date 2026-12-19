@@ -4019,6 +4019,62 @@
       "lifeWork": false,
       "status": "completed",
       "createdAt": "2026-12-12T08:09:41.960Z"
+    },
+    {
+      "id": "048ab5b2-95fd-4f2c-91bd-017def90ca43",
+      "title": "룩백",
+      "image": "look-back.jpg",
+      "namuWikiUrl": "https://namu.wiki/w/%EB%A3%A9%20%EB%B0%B1",
+      "watchedAt": "",
+      "rating": 5,
+      "review": "Thank you, Kyoto Animation",
+      "longReview": "",
+      "types": ["만화"],
+      "lifeWork": false,
+      "status": "completed",
+      "createdAt": "2026-12-19T15:03:00.000Z"
+    },
+    {
+      "id": "f503f3df-f0e3-4841-bcc5-03d3db4dcfe4",
+      "title": "안녕, 에리",
+      "image": "goodbye-eri.jpg",
+      "namuWikiUrl": "https://namu.wiki/w/%EC%95%88%EB%85%95%2C%20%EC%97%90%EB%A6%AC",
+      "watchedAt": "",
+      "rating": 5,
+      "review": "우리는 어떻게 기억 당할 수 있는가",
+      "longReview": "",
+      "types": ["만화"],
+      "lifeWork": false,
+      "status": "completed",
+      "createdAt": "2026-12-19T15:03:00.001Z"
+    },
+    {
+      "id": "74b97943-e5ec-4eb0-8329-385d52b2e0dc",
+      "title": "사이버펑크: 엣지러너 2",
+      "image": "edgerunners-2.jpg",
+      "namuWikiUrl": "https://namu.wiki/w/%EC%82%AC%EC%9D%B4%EB%B2%84%ED%8E%91%ED%81%AC%3A%20%EC%97%A3%EC%A7%80%EB%9F%AC%EB%84%88%202",
+      "watchedAt": "",
+      "rating": 5,
+      "review": "",
+      "longReview": "",
+      "types": ["애니메이션"],
+      "lifeWork": false,
+      "status": "watching",
+      "createdAt": "2026-12-19T15:03:00.002Z"
+    },
+    {
+      "id": "eafff5af-1465-4e86-ab17-305a3b2f8b52",
+      "title": "베를린 천사의 시",
+      "image": "wings-of-desire.jpg",
+      "namuWikiUrl": "https://namu.wiki/w/%EB%B2%A0%EB%A5%BC%EB%A6%B0%20%EC%B2%9C%EC%82%AC%EC%9D%98%20%EC%8B%9C",
+      "watchedAt": "",
+      "rating": 3,
+      "review": "",
+      "longReview": "",
+      "types": ["영화"],
+      "lifeWork": false,
+      "status": "watching",
+      "createdAt": "2026-12-19T15:03:00.003Z"
     }
   ];
 
