@@ -4059,7 +4059,7 @@
       "longReview": "",
       "types": ["애니메이션"],
       "lifeWork": false,
-      "status": "watching",
+      "status": "completed",
       "createdAt": "2026-12-19T15:03:00.002Z"
     },
     {
