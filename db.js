@@ -4079,7 +4079,7 @@
     {
       "id": "6ae8d2be-d09d-441c-badc-95bb8e03377a",
       "title": "지킬 박사와 하이드",
-      "image": "jekyll-hyde.png",
+      "image": "jekyll-hyde-hd.jpg",
       "namuWikiUrl": "https://namu.wiki/w/%EC%A7%80%ED%82%AC%20%EB%B0%95%EC%82%AC%EC%99%80%20%ED%95%98%EC%9D%B4%EB%93%9C",
       "watchedAt": "",
       "rating": 5,
@@ -4093,7 +4093,7 @@
     {
       "id": "e710a451-04bf-44b7-8a5b-2bffa0ac1fc0",
       "title": "우리들의 일그러진 영웅",
-      "image": "twisted-hero.png",
+      "image": "twisted-hero-hd.jpg",
       "namuWikiUrl": "https://namu.wiki/w/%EC%9A%B0%EB%A6%AC%EB%93%A4%EC%9D%98%20%EC%9D%BC%EA%B7%B8%EB%9F%AC%EC%A7%84%20%EC%98%81%EC%9B%85",
       "watchedAt": "",
       "rating": 5,
@@ -4107,7 +4107,7 @@
     {
       "id": "53069fc1-11f1-4af3-9c30-0d57e90f7398",
       "title": "플랜더스의 개",
-      "image": "flanders.png",
+      "image": "flanders-hd.jpg",
       "namuWikiUrl": "https://namu.wiki/w/%ED%94%8C%EB%9E%9C%EB%8D%94%EC%8A%A4%EC%9D%98%20%EA%B0%9C",
       "watchedAt": "",
       "rating": 5,
@@ -4121,7 +4121,7 @@
     {
       "id": "f8982a62-3528-4da4-bcf2-67269dcc85ca",
       "title": "빈처",
-      "image": "poor-wife.png",
+      "image": "poor-wife-hd.png",
       "namuWikiUrl": "https://namu.wiki/w/%EB%B9%88%EC%B2%98",
       "watchedAt": "",
       "rating": 5,
@@ -4135,7 +4135,7 @@
     {
       "id": "5eb9eb30-dbd7-4f43-bfa7-d482787e8dd9",
       "title": "운수 좋은 날",
-      "image": "lucky-day.png",
+      "image": "lucky-day-hd.jpg",
       "namuWikiUrl": "https://namu.wiki/w/%EC%9A%B4%EC%88%98%20%EC%A2%8B%EC%9D%80%20%EB%82%A0",
       "watchedAt": "",
       "rating": 5,
@@ -4149,7 +4149,7 @@
     {
       "id": "96aec334-e7ba-4d44-ab41-2c4d26498fac",
       "title": "동백꽃",
-      "image": "camellias.png",
+      "image": "camellias-hd.jpg",
       "namuWikiUrl": "https://namu.wiki/w/%EB%8F%99%EB%B0%B1%EA%BD%83(%EC%86%8C%EC%84%A4)",
       "watchedAt": "",
       "rating": 4,
@@ -4163,7 +4163,7 @@
     {
       "id": "b1b6f24b-a1b5-41a3-8bc0-5839ee29a5e9",
       "title": "달러구트 꿈 백화점",
-      "image": "dallergut.png",
+      "image": "dallergut-hd.jpg",
       "namuWikiUrl": "https://namu.wiki/w/%EB%8B%AC%EB%9F%AC%EA%B5%AC%ED%8A%B8%20%EA%BF%88%20%EB%B0%B1%ED%99%94%EC%A0%90",
       "watchedAt": "",
       "rating": 3,
@@ -4177,7 +4177,7 @@
     {
       "id": "cfb42eb3-244f-4382-9c5f-1e90e332b216",
       "title": "아몬드",
-      "image": "almond.png",
+      "image": "almond-hd.jpg",
       "namuWikiUrl": "https://namu.wiki/w/%EC%95%84%EB%AA%AC%EB%93%9C(%EC%86%8C%EC%84%A4)",
       "watchedAt": "",
       "rating": 4,
@@ -4191,7 +4191,7 @@
     {
       "id": "918ca613-9081-4dd3-ba66-360735575276",
       "title": "1984",
-      "image": "orwell-1984.png",
+      "image": "orwell-1984-hd.png",
       "namuWikiUrl": "https://namu.wiki/w/1984(%EC%86%8C%EC%84%A4)",
       "watchedAt": "",
       "rating": 5,
@@ -4233,7 +4233,7 @@
     {
       "id": "a750a6ed-6513-4be3-a96d-498efde152d8",
       "title": "사상 최강의 철학 입문",
-      "image": "philosophy-intro.png",
+      "image": "philosophy-intro-hd.jpg",
       "namuWikiUrl": "",
       "watchedAt": "",
       "rating": 4,
@@ -4247,7 +4247,7 @@
     {
       "id": "4c85818c-54b2-4b71-806d-60c6eacbffde",
       "title": "아나키즘",
-      "image": "anarchism-ha.png",
+      "image": "anarchism-ha-hd.png",
       "namuWikiUrl": "",
       "watchedAt": "",
       "rating": 3.5,
@@ -4261,7 +4261,7 @@
     {
       "id": "3956d5a3-b594-4405-be19-8b4a84210abf",
       "title": "세상을 읽는 수학책",
-      "image": "math-world.png",
+      "image": "math-world-hd.jpg",
       "namuWikiUrl": "",
       "watchedAt": "",
       "rating": 2,
@@ -4275,7 +4275,7 @@
     {
       "id": "6c5363da-c02f-4e37-a6df-6b691a4c7b6c",
       "title": "지적 대화를 위한 넓고 얕은 지식 1",
-      "image": "broad-knowledge-1.png",
+      "image": "broad-knowledge-1-hd.jpg",
       "namuWikiUrl": "https://namu.wiki/w/%EC%A7%80%EC%A0%81%20%EB%8C%80%ED%99%94%EB%A5%BC%20%EC%9C%84%ED%95%9C%20%EB%84%93%EA%B3%A0%20%EC%96%95%EC%9D%80%20%EC%A7%80%EC%8B%9D",
       "watchedAt": "",
       "rating": 2.5,
@@ -4289,7 +4289,7 @@
     {
       "id": "8544b2d9-5d57-47ef-9b44-9bca47802347",
       "title": "소울",
-      "image": "soul-2020.png",
+      "image": "soul-2020-hd.jpg",
       "namuWikiUrl": "https://namu.wiki/w/%EC%86%8C%EC%9A%B8(%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98)",
       "watchedAt": "",
       "rating": 4,
@@ -4303,7 +4303,7 @@
     {
       "id": "601da18c-0b21-4608-b719-6c2bdb406fc8",
       "title": "말모이",
-      "image": "malmoe.png",
+      "image": "malmoe-hd.jpg",
       "namuWikiUrl": "https://namu.wiki/w/%EB%A7%90%EB%AA%A8%EC%9D%B4(%EC%98%81%ED%99%94)",
       "watchedAt": "",
       "rating": 3.5,
