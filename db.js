@@ -3547,7 +3547,7 @@
     {
       "id": "c6a25f9f-9a1f-404e-b8c0-597495765710",
       "title": "마약왕",
-      "image": "마약왕.webp",
+      "image": "drug-king-kr.jpg",
       "namuWikiUrl": "https://namu.wiki/w/%EB%A7%88%EC%95%BD%EC%99%95",
       "watchedAt": "",
       "rating": 5,
