@@ -10,9 +10,10 @@
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="cyber.css">
   <script src="db.js?v=f71200b2" defer></script>
-  <script src="app.js?v=6fc08ed7" defer></script>
+  <script src="app.js?v=feeb2355" defer></script>
 <link rel="stylesheet" href="hologram.css?v=20261104">
 <script src="hologram.js?v=20261103" defer></script>
+  <link rel="stylesheet" href="ratings.css?v=1">
 </head>
 <body class="review-site">
   <svg class="icon-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -47,6 +48,29 @@
         <div class="hero-caption" aria-hidden="true"><span class="hazard-strip"></span><span>KEEP WHAT MOVES YOU.</span></div>
       </div>
       <div class="hero-art" aria-hidden="true"><svg class="holo-scene" viewBox="0 0 500 330" fill="none" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="holo-glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8affed" stop-opacity=".15"/><stop offset=".55" stop-color="#3d8ecb" stop-opacity=".04"/><stop offset="1" stop-color="#a58aff" stop-opacity=".17"/></linearGradient><radialGradient id="holo-aura"><stop stop-color="#6ce5da" stop-opacity=".13"/><stop offset="1" stop-color="#6ce5da" stop-opacity="0"/></radialGradient></defs><ellipse cx="250" cy="175" rx="190" ry="145" fill="url(#holo-aura)"/><path class="wire faint" d="M24 65V30H65M435 30h41v35M24 255v35h41M435 290h41v-35M250 20v10M250 290v10M14 160h12M474 160h12"/><text class="label" x="30" y="20">PERSONAL / ARCHIVE SYSTEM</text><text class="label" x="410" y="310">EST. 2026</text><g class="holo-orbit"><circle class="wire faint" cx="250" cy="162" r="125"/><circle class="wire holo-trace" cx="250" cy="162" r="114"/><circle class="solid" cx="250" cy="48" r="3"/></g><g class="holo-float-delayed"><path class="glass" d="m147 93 102-22v141l-102 22Z"/><path class="wire faint" d="m162 115 70-15m-70 25 70-15m-70 92 70-15"/></g><g class="holo-float"><path class="glass" d="m224 77 103 22v141l-103-22Z"/><path class="wire" d="m241 100 69 15v75l-69-15Z"/><path class="wire violet" d="m250 157 16-17 13 14 16-20 15 29"/><circle class="wire" cx="260" cy="127" r="6"/><path class="wire faint" d="m241 193 69 15m-69-5 44 10"/></g><ellipse class="wire violet" cx="250" cy="162" rx="163" ry="48" transform="rotate(-25 250 162)"/><path class="wire faint" d="M327 115h52l23-24h50M147 213H98l-18 18H44"/><text class="bright-label" x="378" y="78">COLLECTION</text><text class="label" x="43" y="250">KEEP THE FEELING</text></svg><div class="holo-readout"><span>PERSONAL COLLECTION</span><span>R / 03</span></div></div>
+    </section>
+
+    <section class="rating-guide" aria-label="평가 기준과 별점 통계">
+      <details open>
+        <summary>별점 기준</summary>
+        <dl>
+          <div><dt><b>5.0</b> 걸작</dt><dd>해당 분야에서 도달할 수 있는 최고의 경지를 보여준 작품. 하나 이상의 측면에서 대체하기 어려운 탁월함을 지님.</dd></div>
+          <div><dt><b>4.5</b> 명작</dt><dd>뛰어난 완성도와 독자적인 매력을 갖추었으며, 아쉬움보다 성취가 압도적으로 큰 작품.</dd></div>
+          <div><dt><b>4.0</b> 수작</dt><dd>분명한 장점과 충분한 완성도를 갖추어 감상할 것을 적극적으로 권할 수 있는 작품.</dd></div>
+          <div><dt><b>3.5</b> 양작</dt><dd>평균 이상의 재미나 가치를 제공하지만, 한계와 아쉬움 역시 뚜렷한 작품.</dd></div>
+          <div><dt><b>3.0</b> 평작</dt><dd>본연의 목적을 무난하게 수행하며, 킬링타임이나 가벼운 지식 습득에 적합한 작품.</dd></div>
+          <div><dt><b>2.5</b> 범작</dt><dd>일부 장점은 있지만 굳이 시간을 투자할 이유가 부족하며, 더 나은 대체재가 많은 작품.</dd></div>
+          <div><dt><b>2.0</b> 졸작</dt><dd>명백한 결함이 감상 경험을 저해하며, 투자한 시간에 비해 얻는 것이 부족한 작품.</dd></div>
+          <div><dt><b>1.5</b> 태작</dt><dd>극히 일부 장점을 제외하면 작품으로서 기본적인 역할조차 수행하지 못하는 작품.</dd></div>
+          <div><dt><b>1.0</b> 최악</dt><dd>작품의 존재 의의를 찾기 어려우며, 감상에 소비한 시간과 비용을 후회하게 만드는 작품.</dd></div>
+        </dl>
+      </details>
+      <p class="life-rule"><strong>인생작</strong> 작품에 대한 기억이 사라진다면, 나는 내 삶의 일부를 잃었다고 느낄 작품</p>
+      <div class="rating-stats" role="status" aria-atomic="true">
+        <span id="rating-scope"></span>
+        <span>평균 별점 <b id="rating-mean">—</b></span>
+        <span title="현재 목록 전체를 모집단으로 계산합니다">표준편차 <b id="rating-sd">—</b></span>
+      </div>
     </section>
 
     <section class="collection" aria-labelledby="works-title">

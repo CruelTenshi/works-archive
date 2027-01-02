@@ -124,6 +124,20 @@
     if (!hasMore && observer) observer.unobserve(sentinel);
   }
 
+  function renderRatingStats(works) {
+    const n = works.length;
+    const type = state.type === "all" ? "모든 유형" : state.type;
+    $("#rating-scope").textContent = type + " · " + n + "편";
+    // Use the complete filtered population, including cards not loaded yet.
+    const sum = works.reduce((total, work) => total + work.rating, 0);
+    const mean = n ? sum / n : 0;
+    const variance = n ? works.reduce((total, work) =>
+      total + (work.rating - mean) ** 2, 0) / n : 0;
+    const format = hundredths => (Math.round(hundredths) / 100).toFixed(2);
+    $("#rating-mean").textContent = n ? format(sum * 100 / n) : "—";
+    $("#rating-sd").textContent = n ? format(Math.sqrt(variance) * 100) : "—";
+  }
+
   function render() {
     const all = DB.getAll();
     $("#count-all").textContent = all.length;
@@ -144,6 +158,7 @@
       if (state.sort === "rating-low") return a.rating - b.rating || collator.compare(a.title,b.title);
       return Date.parse(b.createdAt) - Date.parse(a.createdAt) || collator.compare(a.title,b.title);
     });
+    renderRatingStats(state.filtered);
     $("#result-count").textContent = state.filtered.length;
     grid.replaceChildren();
     state.shown = 0;
